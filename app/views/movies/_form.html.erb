@@ -1,0 +1,13 @@
+<%= form_with(model: movie, local: true) do |form| %>
+  <div class="field">
+    <%= form.label :title, "Title" %>
+    <%= form.text_field :title, id: "Title" %>
+  </div>
+  <div class="field">
+    <%= form.label :rating, "Rating" %>
+    <%= form.select :rating, ['G', 'PG', 'PG-13', 'R'], {}, id: "Rating" %>
+  </div>
+  <div class="actions">
+    <%= form.submit "Save Changes" %>
+  </div>
+<% end %>
